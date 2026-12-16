@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/logo.png" width="820" alt="boruta"></p>
+<p align="center"><img src="assets/logo.png" width="328" height="300" alt="boruta"></p>
 
 # boruta
 
