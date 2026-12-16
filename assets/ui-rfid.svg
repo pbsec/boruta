@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="340" viewBox="0 0 260 170" font-family="ui-monospace,'DejaVu Sans Mono',Menlo,Consolas,monospace">
+  <rect x="0" y="0" width="260" height="170" rx="12" fill="#1c2127"/>
+  <rect x="4" y="4" width="252" height="162" rx="9" fill="#2b313a"/>
+  <g transform="translate(10,10)">
+    <rect x="0" y="0" width="240" height="135" rx="2" fill="#0b0f14"/>
+    <rect x="0" y="0" width="240" height="15" fill="#161b22"/>
+    <rect x="0" y="0" width="3" height="15" fill="#d26fcb"/>
+    <text x="8" y="10.5" font-size="8.5" fill="#d26fcb">RFID &gt; Scan / Read</text>
+    <text x="236" y="10.5" text-anchor="end" font-size="7" fill="#8b96a3">82%  SD</text>
+    <text x="8" y="28" font-size="8.5" fill="#3fb568">CARD DETECTED</text>
+    <g font-size="8">
+      <text x="8" y="44" fill="#6e7a88">Type</text>    <text x="86" y="44" fill="#cfd8e3">MIFARE Classic 1K</text>
+      <text x="8" y="56" fill="#6e7a88">UID</text>     <text x="86" y="56" fill="#d26fcb">DE AD BE EF</text>
+      <text x="8" y="68" fill="#6e7a88">SAK/ATQA</text><text x="86" y="68" fill="#cfd8e3">08 / 00 04</text>
+      <text x="8" y="80" fill="#6e7a88">Sectors</text> <text x="86" y="80" fill="#cfd8e3">16</text>
+      <text x="8" y="92" fill="#6e7a88">Cracked</text> <text x="86" y="92" fill="#3fb568">14/16  (dictionary)</text>
+      <text x="8" y="104" fill="#6e7a88">Magic</text>   <text x="86" y="104" fill="#e6a23c">gen4/UMC — write OK</text>
+    </g>
+    <text x="8" y="120" font-size="7" fill="#8b96a3">&gt; rfid/DEADBEEF.mfd</text>
+    <rect x="0" y="123" width="240" height="12" fill="#161b22"/>
+    <text x="5" y="131.5" font-size="7" fill="#8b96a3"><tspan fill="#d26fcb">`</tspan> back  <tspan fill="#d26fcb">R</tspan> reset</text>
+  </g>
+  <text x="130" y="160" text-anchor="middle" font-size="9" fill="#8b96a3">RFID — read + key dictionary, magic gen1-4</text>
+</svg>

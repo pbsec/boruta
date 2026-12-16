@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="340" viewBox="0 0 260 170" font-family="ui-monospace,'DejaVu Sans Mono',Menlo,Consolas,monospace">
+  <rect x="0" y="0" width="260" height="170" rx="12" fill="#1c2127"/>
+  <rect x="4" y="4" width="252" height="162" rx="9" fill="#2b313a"/>
+  <g transform="translate(10,10)">
+    <rect x="0" y="0" width="240" height="135" rx="2" fill="#0b0f14"/>
+    <rect x="0" y="0" width="240" height="15" fill="#161b22"/>
+    <rect x="0" y="0" width="3" height="15" fill="#4c8ef6"/>
+    <text x="8" y="10.5" font-size="8.5" fill="#4c8ef6">BLE &gt; Scan (8)  !1</text>
+    <text x="236" y="10.5" text-anchor="end" font-size="7" fill="#8b96a3">82%  SD</text>
+    <rect x="0" y="19" width="240" height="13" fill="#17243f"/>
+    <path d="M6 29 L2 22 L10 22 Z" fill="#e6a23c"/>
+    <text x="16" y="28.5" font-size="8" fill="#e6a23c">AirTag (FindMy)</text>
+    <text x="232" y="28.5" text-anchor="end" font-size="7" fill="#8b96a3">-38dB</text>
+    <text x="16" y="41.5" font-size="8" fill="#cfd8e3">Mi Smart Band 7</text>
+    <text x="232" y="41.5" text-anchor="end" font-size="7" fill="#8b96a3">-49dB</text>
+    <text x="16" y="54.5" font-size="8" fill="#cfd8e3">JBL Flip 6</text>
+    <text x="232" y="54.5" text-anchor="end" font-size="7" fill="#8b96a3">-58dB</text>
+    <text x="16" y="67.5" font-size="8" fill="#cfd8e3">iTAG_2C</text>
+    <text x="232" y="67.5" text-anchor="end" font-size="7" fill="#8b96a3">-63dB</text>
+    <text x="16" y="80.5" font-size="8" fill="#cfd8e3">Samsung TV</text>
+    <text x="232" y="80.5" text-anchor="end" font-size="7" fill="#8b96a3">-70dB</text>
+    <text x="16" y="93.5" font-size="8" fill="#cfd8e3">4C:A1:6B:9F:..</text>
+    <text x="232" y="93.5" text-anchor="end" font-size="7" fill="#8b96a3">-77dB</text>
+    <text x="16" y="106.5" font-size="8" fill="#8b96a3">7E:33:02:D1:..</text>
+    <text x="232" y="106.5" text-anchor="end" font-size="7" fill="#8b96a3">-84dB</text>
+    <rect x="0" y="123" width="240" height="12" fill="#161b22"/>
+    <text x="5" y="131.5" font-size="7" fill="#8b96a3"><tspan fill="#4c8ef6">;/.</tspan> nav  <tspan fill="#4c8ef6">OK</tspan> details  <tspan fill="#4c8ef6">`</tspan> back</text>
+  </g>
+  <text x="130" y="160" text-anchor="middle" font-size="9" fill="#8b96a3">BLE / Scan — RSSI sort, tracker detection (▲)</text>
+</svg>

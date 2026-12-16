@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="340" viewBox="0 0 260 170" font-family="ui-monospace,'DejaVu Sans Mono',Menlo,Consolas,monospace">
+  <rect x="0" y="0" width="260" height="170" rx="12" fill="#1c2127"/>
+  <rect x="4" y="4" width="252" height="162" rx="9" fill="#2b313a"/>
+  <g transform="translate(10,10)">
+    <rect x="0" y="0" width="240" height="135" rx="2" fill="#0b0f14"/>
+    <rect x="0" y="0" width="240" height="15" fill="#161b22"/>
+    <rect x="0" y="0" width="3" height="15" fill="#34c6d6"/>
+    <text x="8" y="10.5" font-size="8.5" fill="#34c6d6">WiFi (12) ch6  *3</text>
+    <text x="236" y="10.5" text-anchor="end" font-size="7" fill="#8b96a3">82%  SD</text>
+
+    <rect x="0" y="18" width="240" height="13" fill="#123038"/>
+    <text x="4" y="27.5" font-size="8" fill="#3fb568">*</text>
+    <text x="12" y="27.5" font-size="8" fill="#34c6d6">HomeNet24</text>
+    <text x="236" y="27.5" text-anchor="end" font-size="7" fill="#34c6d6">c6 WPA2 u2 -42</text>
+
+    <text x="12" y="40.5" font-size="8" fill="#cfd8e3">CorpWiFi</text>
+    <text x="236" y="40.5" text-anchor="end" font-size="7" fill="#8b96a3">c11 WPA2-E -57</text>
+
+    <text x="4" y="53.5" font-size="8" fill="#3fb568">*</text>
+    <text x="12" y="53.5" font-size="8" fill="#cfd8e3">Office_guest</text>
+    <text x="236" y="53.5" text-anchor="end" font-size="7" fill="#8b96a3">c1 WPA2 u1 -60</text>
+
+    <text x="12" y="66.5" font-size="8" fill="#cfd8e3">FreeHotspot</text>
+    <text x="236" y="66.5" text-anchor="end" font-size="7" fill="#8b96a3">c6 OPEN -66</text>
+
+    <text x="4" y="79.5" font-size="8" fill="#3fb568">*</text>
+    <text x="12" y="79.5" font-size="8" fill="#cfd8e3">Smith_Home</text>
+    <text x="236" y="79.5" text-anchor="end" font-size="7" fill="#8b96a3">c3 WPA/2 W -71</text>
+
+    <text x="12" y="92.5" font-size="8" fill="#8b96a3">&lt;hidden&gt; 26:97:27:3B:..</text>
+    <text x="236" y="92.5" text-anchor="end" font-size="7" fill="#8b96a3">c11 WPA3 -79</text>
+
+    <!-- 2-liniowy pasek akcji (jak drawKeyHints2) -->
+    <rect x="0" y="110" width="240" height="12" fill="#161b22"/>
+    <text x="5" y="118.5" font-size="7" fill="#8b96a3"><tspan fill="#34c6d6">OK</tspan>Details  <tspan fill="#34c6d6">spc</tspan>Target  <tspan fill="#34c6d6">P</tspan>robe  <tspan fill="#34c6d6">R</tspan>escan</text>
+    <rect x="0" y="122" width="240" height="13" fill="#161b22"/>
+    <text x="5" y="131" font-size="7" fill="#8b96a3"><tspan fill="#34c6d6">D</tspan>eauth  <tspan fill="#34c6d6">H</tspan>andshake  <tspan fill="#34c6d6">F</tspan>akeAP  <tspan fill="#34c6d6">E</tspan>vilTwin</text>
+  </g>
+  <text x="130" y="160" text-anchor="middle" font-size="9" fill="#8b96a3">WiFi / Scan</text>
+</svg>

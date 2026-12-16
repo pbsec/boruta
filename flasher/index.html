@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>boruta — web flasher</title>
+  <script type="module" src="https://unpkg.com/esp-web-tools@10/dist/web/install-button.js?module"></script>
+  <style>
+    :root{
+      --bg:#07090c; --panel:#0e1319; --fg:#e8f0f5; --dim:#7c8a97;
+      --accent:#07e0e0; --warn:#ffae33; --danger:#ff4d4d; --line:#1b232c;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;height:100%}
+    body{
+      background:radial-gradient(1200px 600px at 50% -10%, #0d161c 0%, var(--bg) 60%);
+      color:var(--fg);
+      font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"DejaVu Sans Mono",monospace;
+      display:flex;min-height:100%;align-items:center;justify-content:center;padding:24px;
+    }
+    .card{
+      width:100%;max-width:560px;background:var(--panel);
+      border:1px solid var(--line);border-radius:14px;padding:28px 26px;
+      box-shadow:0 20px 60px rgba(0,0,0,.5);
+    }
+    .brand{display:flex;align-items:baseline;gap:10px;margin:0 0 2px}
+    .brand h1{font-size:34px;letter-spacing:.06em;margin:0;color:var(--accent)}
+    .brand .ver{color:var(--dim);font-size:13px}
+    .sub{color:var(--dim);font-size:13px;margin:0 0 22px;line-height:1.5}
+    .install{display:flex;justify-content:center;margin:22px 0 18px}
+    button.flash{
+      appearance:none;cursor:pointer;font:inherit;font-size:15px;font-weight:600;
+      color:#02110f;background:var(--accent);border:none;border-radius:10px;
+      padding:13px 26px;letter-spacing:.03em;transition:transform .05s ease,filter .15s ease;
+    }
+    button.flash:hover{filter:brightness(1.08)}
+    button.flash:active{transform:translatey(1px)}
+    .unsupported,.not-allowed{display:block;color:var(--warn);font-size:13px;text-align:center;line-height:1.5}
+    .steps{border-top:1px solid var(--line);margin-top:20px;padding-top:18px}
+    .steps h2{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim);margin:0 0 10px}
+    ol{margin:0;padding-left:20px;line-height:1.7;font-size:13.5px}
+    ol code{background:#0a0f14;border:1px solid var(--line);border-radius:5px;padding:1px 6px;color:var(--accent)}
+    .req{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 2px}
+    .chip{font-size:11.5px;color:var(--dim);border:1px solid var(--line);border-radius:999px;padding:4px 10px}
+    .note{margin-top:18px;padding:12px 14px;border:1px solid #33240e;background:#1a1407;
+      border-radius:10px;color:var(--warn);font-size:12px;line-height:1.55}
+    a{color:var(--accent)}
+    footer{margin-top:18px;color:var(--dim);font-size:11px;text-align:center}
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="brand"><h1>boruta</h1><span class="ver">1.0.0</span></div>
+    <p class="sub">Pentest firmware for the M5Stack&nbsp;Cardputer&nbsp;ADV (ESP32-S3).
+       Flash straight from the browser over Web Serial.</p>
+
+    <div class="req">
+      <span class="chip">Chrome / Edge / Opera (desktop)</span>
+      <span class="chip">USB-C data cable</span>
+      <span class="chip">https or localhost</span>
+    </div>
+
+    <div class="install">
+      <esp-web-install-button manifest="./manifest.json">
+        <button class="flash" slot="activate">Connect &amp; install</button>
+        <span slot="unsupported" class="unsupported">
+          This browser doesn't support Web Serial — use Chrome, Edge or Opera on desktop.
+        </span>
+        <span slot="not-allowed" class="not-allowed">
+          The page must be served over https:// or http://localhost.
+        </span>
+      </esp-web-install-button>
+    </div>
+
+    <div class="steps">
+      <h2>How to flash</h2>
+      <ol>
+        <li>Connect the Cardputer ADV with a USB-C data cable.</li>
+        <li>Click <b>Connect &amp; install</b> and pick the device's serial port.</li>
+        <li>On first install tick <b>Erase device</b>, then <b>Install</b>.</li>
+        <li>When it finishes, the device reboots into boruta.</li>
+      </ol>
+    </div>
+
+    <div class="note">
+      For authorized security testing and learning only. Using it against networks, devices
+      or cards without explicit consent is illegal. The operator bears responsibility for
+      legal compliance.
+    </div>
+
+    <footer>MIT · Web Serial · esp-web-tools</footer>
+  </main>
+</body>
+</html>
