@@ -30,7 +30,7 @@ action when needed.
 - **Deauth**, targeted — unicast to known/observed stations + broadcast (target basket).
 - **Handshake / PMKID** — M1↔M2 pairing by STA, targeted deauth, clientless PMKID
   (association attack); saved in hashcat 22000 format + `.pcap`.
-- **Pwnagotchi** — passive handshake/PMKID harvester (channel hopping).
+- **Pwnagotchi** — passive/active handshake/PMKID harvester (channel hopping).
 - **Evil Twin / Fake AP** — captive portal, deauth-assisted mode (herds the original's
   clients), PSK verification against captured material.
 - **KARMA** — listen to PNL → impersonate a requested open SSID + portal.
