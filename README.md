@@ -35,7 +35,6 @@ action when needed.
   clients), PSK verification against captured material.
 - **KARMA** — listen to PNL → impersonate a requested open SSID + portal.
 - **PCAP Sniffer** — hop/lock, plaintext-frame stats (mgmt/data/deauth/EAPOL/PMKID), `.pcap` save.
-- **WPA2-Enterprise cert** — grab the RADIUS server's X.509 certificate (full details + PEM to SD).
 
 **WiFi-STA (after joining a network)**
 - **Passive recon** — listen to mDNS/SSDP/LLMNR/NBT-NS, host inventory + service port from SSDP.
