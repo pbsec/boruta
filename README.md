@@ -1,6 +1,9 @@
-<p align="center"><img src="assets/logo.png" width="270" height="300" alt="boruta"></p>
+<p align="center"><img src="assets/logo.png" width="270" height="300" alt="boruta"><br/>
+boruta v1.0.0 - offensive firmware for cardputer-adv<br/>
+  _______________________________________</p>
 
 # boruta
+
 
 >**Boruta** is a devil from Polish folklore — lord of Łęczyca castle. He is depicted as a
 Polish nobleman with a sabre, or as a black bird (raven/owl), guarding treasure
@@ -10,7 +13,6 @@ hidden in the castle cellars. He punishes pride but keeps his word. The name der
 Like its namesake, the firmware works **in the shadows and scouts the ground**: recon first,
 action when needed.
 
----
 
 ## Hardware
 
@@ -66,7 +68,7 @@ action when needed.
 
 ## Interface
 
-<table>
+<table align="center">
 <tr>
 <td><img src="assets/ui-main-menu.svg" width="360" alt="main menu"></td>
 <td><img src="assets/ui-wifi-scan.svg" width="360" alt="WiFi / Scan"></td>
